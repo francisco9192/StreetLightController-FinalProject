@@ -1,8 +1,9 @@
 // Francisco Tovar - T2: Update the light based on motion.
-#include "StreetlightController.h"
+#include "tasks.h"
 #include <iostream>
 using namespace std;
 
+// T2 - Francisco Tovar: activateMotionLight.
 void activateMotionLight(StreetlightController& controller) {
     // Do not cancel a manual brightness setting.
     if (!controller.isAutomaticMode()) {

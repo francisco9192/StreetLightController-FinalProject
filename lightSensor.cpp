@@ -1,12 +1,15 @@
+// T5 - Oluwadamilare Mustapha: simulated ambient light input.
+#include "tasks.h"
+#include "input.h"
 #include <iostream>
 
-// Simulated hardware (replace with your real sensor and output pin)
-float simulatedLux = 0.0f;
-
-// Detects ambient light and returns it in lux
-float lightSensor() {
-    // Replace with a real read, e.g.:
-    //   return analogRead(A0) * LUX_PER_COUNT;   // LDR on ADC (needs calibration)
-    //   return lightMeter.readLightLevel();      // BH1750, already in lux
-    return simulatedLux;
+// T5 - Oluwadamilare Mustapha: save a normalized light level and update automatic brightness.
+void lightSensor(StreetlightController& controller) {
+    int level;
+    if (!readInteger("Enter simulated light level (0 = dark, 100 = bright): ", 0, 100, level)) return;
+    controller.getLightSensor().setLightLevel(level);
+    controller.updateAutomaticBrightness();
+    std::cout << "Simulated light level: " << level << "/100\n";
+    std::cout << "Streetlight brightness: "
+              << controller.getBrightnessSensor().getBrightness() << "%\n";
 }

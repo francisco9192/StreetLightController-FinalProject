@@ -1,6 +1,8 @@
-#include "StreetlightController.h"
+// T6 - Kenji Matsumoto: runAutomaticMode.
+#include "tasks.h"
 #include <iostream>
 
+// T6 - Kenji Matsumoto: runAutomaticMode.
 void runAutomaticMode(StreetlightController& controller) {
     controller.setAutomaticMode(true);
     controller.updateAutomaticBrightness();

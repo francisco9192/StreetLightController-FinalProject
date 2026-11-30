@@ -1,8 +1,9 @@
 // Francisco Tovar - T8: Show the current controller readings.
-#include "StreetlightController.h"
+#include "tasks.h"
 #include <iostream>
 using namespace std;
 
+// T8 - Francisco Tovar: displayStatus.
 void displayStatus(const StreetlightController& controller) {
     int brightness = controller.getBrightnessSensor().getBrightness();
     cout << "\n----- CONTROLLER STATUS -----\n";
