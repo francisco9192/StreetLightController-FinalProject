@@ -39,7 +39,7 @@ g++ -std=c++17 main.cpp motionSensor.cpp activateMotionLight.cpp setManualBright
 
 ## Documentation
 
-Our Iteration 3 report and updated Excel project plan are located in the docs folder.
+Our Iteration 3 & 4 reports and updated Excel project plan are located in the docs folder.
 
 ## Team Members
 
