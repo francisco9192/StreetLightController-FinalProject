@@ -33,7 +33,7 @@ g++ -std=c++17 -Wall -Wextra -pedantic main.cpp StreetlightController.cpp input.
 6. After compilation succeeds, run the program in Windows PowerShell:
 
 ```powershell
-.\streetlight.exe
+./streetlight.exe
 ```
 
 7. Select options 1–8 to use the controller. Select option 8 to display its current status, or enter 0 to exit.
