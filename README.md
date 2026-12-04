@@ -20,22 +20,23 @@ We are using C++ to develop our program, Visual Studio Code to write and test th
 
 ## How to Compile and Run
 
-1. Download the repository as a ZIP file and extract it.
-2. Open the project folder in Visual Studio Code.
-3. Open the terminal.
-4. Compile the program using:
+1. Install a C++ compiler with C++17 support, such as g++, and make sure it is available in your terminal.
+2. Download the repository as a ZIP file and extract it.
+3. Open the extracted project folder in Visual Studio Code.
+4. Open Terminal > New Terminal. Make sure the terminal is in the folder containing main.cpp and the other source files.
+5. Compile the program:
 
 ```powershell
-g++ -std=c++17 main.cpp motionSensor.cpp activateMotionLight.cpp setManualBrightness.cpp setNightBrightness.cpp lightSensor.cpp runAutomaticMode.cpp manualOverride.cpp displayStatus.cpp -o streetlight.exe
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp StreetlightController.cpp input.cpp motionSensor.cpp activateMotionLight.cpp setManualBrightness.cpp setNightBrightness.cpp lightSensor.cpp runAutomaticMode.cpp manualOverride.cpp displayStatus.cpp -o streetlight.exe
 ```
 
-5. Run the program using:
+6. After compilation succeeds, run the program in Windows PowerShell:
 
 ```powershell
 .\streetlight.exe
 ```
 
-6. Select an option from the menu. Enter 0 to exit the program.
+7. Select options 1–8 to use the controller. Select option 8 to display its current status, or enter 0 to exit.
 
 ## Documentation
 
